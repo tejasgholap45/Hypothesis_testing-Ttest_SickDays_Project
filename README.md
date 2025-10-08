@@ -21,20 +21,13 @@ This project helps understand **hypothesis testing, data visualization, and basi
 ## Example Plots
 
 ### 1. Histogram & Boxplot
-![Histogram & Boxplot](<img width="990" height="390" alt="t-test1" src="https://github.com/user-attachments/assets/3b9cb219-faec-4b89-802b-b6349c1c85ba" />
-)
+![Histogram & Boxplot](<img width="990" height="390" alt="t-test1" src="https://github.com/user-attachments/assets/c4e56833-2a62-485e-a0b1-c22be69f8fcf" />)
 
 ### 2. QQ Plot (WFH Sick Days)
-![QQ Plot](<img width="500" height="390" alt="t-test2" src="https://github.com/user-attachments/assets/f51bb03a-5c05-47e9-92ac-8aee49a1d27d" />
-)
+![QQ Plot](<img width="500" height="390" alt="t-test2" src="https://github.com/user-attachments/assets/e0931765-ca6a-4eeb-9371-b8aa9ea478f7" />)
 
 ---
 
 ## Outcome
 - Visual comparison of sick days between WFH and WFO employees
 - T-test result showing whether the difference in averages is significant or not
-
----
-
-## Author
-Your Name
